@@ -1,0 +1,23 @@
+{
+  "name": "saucedemo-pom",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+    "test": "mocha test/*.test.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chai": "^6.2.2",
+    "fs-extra": "^11.3.6",
+    "pixelmatch": "^7.2.0",
+    "pngjs": "^7.0.0",
+    "selenium-webdriver": "^4.45.0"
+  },
+  "devDependencies": {
+    "mocha": "^11.7.6"
+  }
+}
